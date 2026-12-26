@@ -7,7 +7,7 @@
     var p = iso.split("-");
     return parseInt(p[2], 10) + " " + mois[parseInt(p[1], 10) - 1];
   }
-  function tarif(s) { return s.prix ? s.prix.toLocaleString("fr-FR") + " €" : "Tarif sur demande"; }
+  function tarif(s) { if (s.statut === "reserve") return ""; return s.prix ? s.prix.toLocaleString("fr-FR") + " €" : "Tarif sur demande"; }
   function periode(s) { return "Du " + fmt(s.debut) + " au " + fmt(s.fin); }
 
   document.getElementById("annee").textContent = S.annee;
