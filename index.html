@@ -155,7 +155,14 @@
 
 <div class="visionneuse" id="visionneuse" hidden><img alt=""><button aria-label="Fermer">×</button></div>
 
-<script src="js/donnees.js"></script>
-<script src="js/script.js"></script>
+<script>
+  // Adresse unique à chaque visite : le navigateur ne peut pas réafficher d'anciens tarifs.
+  ["js/donnees.js", "js/script.js"].forEach(function (f) {
+    var s = document.createElement("script");
+    s.src = f + "?t=" + Date.now();
+    s.async = false; // garde l'ordre : données, puis script
+    document.body.appendChild(s);
+  });
+</script>
 </body>
 </html>
