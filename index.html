@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Clos des Cigales – Maison avec piscine à Grabels</title>
+<meta name="description" content="Location d'une maison à Grabels, près de Montpellier (Hérault), à la semaine en juillet et août.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur entete-in">
+    <a href="#accueil" class="logo">Le Clos des Cigales</a>
+    <nav class="menu" id="menu">
+      <a href="#maison">La maison</a>
+      <a href="#galerie">Photos</a>
+      <a href="#tarifs">Tarifs &amp; dispos</a>
+      <a href="#acces">À proximité</a>
+      <a href="#contact" class="btn btn-petit">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section id="accueil" class="hero" style="background-image:url('photos/piscine-1.jpg')">
+  <div class="hero-voile">
+    <div class="conteneur">
+      <h1>Le Clos des Cigales</h1>
+      <p class="hero-sous">Envie de vacances entre Méditerranée, plages et arrière-pays ? Villa climatisée avec piscine privée, aux portes de Montpellier. Pour 6 personnes, à la semaine en juillet et août.</p>
+      <a href="#tarifs" class="btn">Voir les disponibilités</a>
+    </div>
+  </div>
+</section>
+
+<section id="maison" class="section">
+  <div class="conteneur">
+    <h2>La maison</h2>
+    <p class="intro">Notre villa climatisée de 90 m², de plain-pied, vous attend dans une impasse calme de Grabels, aux portes de Montpellier. Elle accueille jusqu'à 6 personnes dans 3 chambres, avec 2 salles de bain.</p>
+    <div class="chiffres">
+      <div><strong>6</strong><span>voyageurs</span></div>
+      <div><strong>3</strong><span>chambres</span></div>
+      <div><strong>2</strong><span>salles de bain</span></div>
+      <div><strong>90 m²</strong><span>de plain-pied</span></div>
+    </div>
+
+    <h3>La piscine</h3>
+    <p>Piscine privée de 9 × 5 m, profondeur 1,20 m, réservée à vos séjours et à l'abri des regards. Ouverte de mai à octobre, de 9 h 30 à 22 h. Transats, parasol, coins d'ombre. Équipée d'une alarme de sécurité.</p>
+
+    <h3>Les chambres</h3>
+    <ul class="couchages">
+      <li><strong>Chambre 1 (parentale)</strong> lit 160 × 200, salle de bain privative avec douche à l'italienne</li>
+      <li><strong>Chambre 2</strong> lit 140 × 190, accès direct à la terrasse</li>
+      <li><strong>Chambre 3</strong> lit 160 × 200, accès direct à la terrasse</li>
+      <li><strong>Séjour</strong> canapé-lit double (dépannage, dans la limite de 6 personnes)</li>
+    </ul>
+
+    <div class="deux-col blocs">
+      <div>
+        <h3>À vivre</h3>
+        <ul>
+          <li>Cuisine ouverte entièrement équipée : four, plaques, micro-ondes, lave-vaisselle, réfrigérateur et congélateur, cafetière Nespresso, bouilloire, grille-pain, blender</li>
+          <li>Salon et salle à manger, TV HD avec chaînes, piano</li>
+          <li>Climatisation et chauffage</li>
+          <li>Fibre Orange, wifi et Ethernet, espace de travail dédié</li>
+          <li>2e salle de bain avec douche, 2 WC</li>
+          <li>Lave-linge, étendoir, fer à repasser</li>
+          <li>Draps, serviettes et produits d'accueil (savon, shampoing, papier toilette) fournis</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Dehors</h3>
+        <ul>
+          <li>Jardin et terrasse ensoleillée</li>
+          <li>Salon de jardin, table pour manger dehors</li>
+          <li>Barbecue</li>
+          <li>Parking gratuit : 2 places devant la maison, et stationnement gratuit dans la rue</li>
+        </ul>
+        <h3>Le quartier</h3>
+        <p>Un écrin de verdure dans la métropole de Montpellier, avec des randonnées au départ de la maison. Commerces à 5 minutes dans le village (supérette, boulangerie, boucherie, pharmacie, centre médical, pizzeria, tabac). Supermarchés et cinéma à 15 minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" class="section section-alt">
+  <div class="conteneur">
+    <h2>Photos</h2>
+    <div class="galerie" id="galerie-grille">
+      <img src="photos/piscine-1.jpg" alt="Piscine et salon de jardin au soleil" loading="lazy">
+      <img src="photos/piscine-2.jpg" alt="Piscine vue depuis la terrasse" loading="lazy">
+      <img src="photos/piscine-3.jpg" alt="Terrasse, bains de soleil et piscine" loading="lazy">
+      <img src="photos/piscine-4.jpg" alt="Piscine avec escalier d'accès" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="tarifs" class="section">
+  <div class="conteneur">
+    <h2>Tarifs et disponibilités <span id="annee"></span></h2>
+    <p>Location du dimanche au dimanche, du 4 juillet au 31 août. Cliquez sur une semaine libre pour la demander.</p>
+    <div class="legende">
+      <span class="pastille libre"></span> Libre
+      <span class="pastille option"></span> Option en cours
+      <span class="pastille reserve"></span> Réservé
+    </div>
+    <div class="semaines" id="semaines"></div>
+    <h3>Conditions</h3>
+    <ul id="conditions"></ul>
+  </div>
+</section>
+
+<section id="acces" class="section section-alt">
+  <div class="conteneur deux-col">
+    <div>
+      <h2>À proximité</h2>
+      <p>En voiture (indispensable).</p>
+      <ul class="distances">
+        <li><strong>Montpellier centre</strong> 25 min</li>
+        <li><strong>Aéroport Montpellier-Méditerranée</strong> 20 min</li>
+        <li><strong>Plages : Palavas, Carnon, Petit et Grand Travers</strong> 30 à 40 min</li>
+        <li><strong>Arrière-pays</strong> Pic Saint-Loup, Saint-Guilhem-le-Désert, grottes des Demoiselles et de Clamouse</li>
+        <li><strong>Plus loin</strong> lac du Salagou, cirque de Mourèze, Cévennes et gorges de la Vis</li>
+      </ul>
+      <p class="petit">L'adresse exacte est communiquée à la réservation.</p>
+    </div>
+    <div class="carte">
+      <iframe title="Carte de Grabels" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=3.76%2C43.62%2C3.84%2C43.67&amp;layer=mapnik&amp;marker=43.6475%2C3.8025"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="conteneur etroit">
+    <h2>Demande de réservation</h2>
+    <p>Nous serons heureux de vous accueillir pour un séjour reposant sous le soleil de l'Hérault. Envoyez votre demande, nous vous répondrons par e-mail. Aucun paiement en ligne.</p>
+    <form id="formulaire" class="formulaire" method="POST">
+      <label>Nom<input name="nom" required></label>
+      <label>E-mail<input type="email" name="email" required></label>
+      <label>Téléphone<input type="tel" name="telephone"></label>
+      <label>Semaine souhaitée<select name="semaine" id="choix-semaine" required></select></label>
+      <label>Nombre de voyageurs<input type="number" name="voyageurs" min="1" max="6" required></label>
+      <label>Message<textarea name="message" rows="4"></textarea></label>
+      <button type="submit" class="btn">Envoyer la demande</button>
+      <p id="form-retour" class="form-retour" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="pied">
+  <div class="conteneur">
+    <p>Le Clos des Cigales, Grabels (Hérault) · <a id="lien-mail" href="#">Nous écrire</a></p>
+  </div>
+</footer>
+
+<div class="visionneuse" id="visionneuse" hidden><img alt=""><button aria-label="Fermer">×</button></div>
+
+<script src="js/donnees.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
